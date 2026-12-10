@@ -7,8 +7,9 @@ empleo-kit actúa **por una persona real, con sus propias cuentas**. Estas regla
    certificados, fechas o canales («WhatsApp») inventados. Lo desconocido se pregunta una vez,
    en una sola tanda, y se guarda.
 2. **Aprobación humana para cada cambio.** Buscar y guardar favoritos está bien. Postular, editar
-   el perfil, subir o borrar documentos requiere el sí de la persona. Una lista corta aprobada en
-   bloque cubre exactamente esas ofertas.
+   el perfil, subir o borrar documentos requiere el sí de la persona. Las postulaciones las
+   prepara el agente y las envía la persona: no hay modo masivo y el agente nunca pulsa el
+   botón final de envío.
 3. **Privacidad.** Los datos reales van en `datos/` (ignorada por git). Nunca se suben ni se pegan
    en issues, logs o páginas públicas. La HV no lleva cédula, fecha de nacimiento, estado civil ni
    referencias familiares (facilitan discriminación y suplantación, y no son obligatorios).

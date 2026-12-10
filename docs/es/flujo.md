@@ -10,8 +10,8 @@ intake ─► hoja-de-vida ─► actualizar-perfil ─► buscar-ofertas ─►
 | 1. Hoja de vida | Se extraen los hechos de la HV actual al YAML; se pregunta lo que falta; se genera DOCX+PDF de 1 página y se revisa con `empleo-kit ats`. | El agente propone, la persona confirma datos |
 | 2. Perfil | El perfil del portal se iguala al YAML y el PDF queda como documento por defecto. | La persona aprueba los cambios |
 | 3. Búsqueda | Búsqueda con ritmo amable; filtro por título, lectura de descripciones, puntaje de encaje; favoritos + `postulaciones.csv`. | El agente |
-| 4. Aprobación | Se presenta la lista corta con salario, contrato y encaje. | La persona: «postula a estas» |
-| 5. Postulación | Preguntas de filtro con datos confirmados; cada envío se verifica. | El agente, dentro de lo aprobado |
+| 4. Elección | Se presenta la lista corta con salario, contrato y encaje. | La persona: «prepara estas» |
+| 5. Postulación | Preguntas de filtro con datos confirmados; el agente se detiene antes del envío final, la persona lo pulsa y luego el agente verifica. | El agente prepara, la persona envía |
 | 6. Seguimiento | Se leen los estados en el portal y se actualiza el registro. | El agente |
 
 ## Uso con Claude Code

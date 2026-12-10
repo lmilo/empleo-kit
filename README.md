@@ -10,7 +10,7 @@ boards. It ships as a Claude Code plugin with Python utilities.
 - **Any trade:** transport, logistics, sales, admin, healthcare, tech, construction, facility
   services and call center each have a profile. A profile carries the ATS keywords, search
   terms and common screening questions for that trade.
-- **Human-approved:** a person approves the shortlist before anything is submitted. There are no
+- **Human-approved:** the agent prepares each application and the person presses the final submit. There are no
   bots, no CAPTCHA bypass and no invented facts.
 
 It started from a common problem in blue-collar and operational hiring: résumés built with
@@ -40,8 +40,8 @@ Files: [before (PDF)](ejemplos/conductor-c2/antes-es.pdf) · after: [ES (PDF)](e
    - update the board profile;
    - search at a polite rate and rank offers by fit;
    - save favourites and present a shortlist;
-   - apply to the offers the person approved, answering screening questions only with confirmed
-     facts;
+   - prepare the applications the person picked, answering screening questions only with
+     confirmed facts, and stop before the final submit;
    - verify each submission and follow up.
 
 ```
@@ -74,8 +74,9 @@ jobs in Medellín, permanent contract, at least 2.5M COP."* For browsing it need
 
 ## Responsible use
 empleo-kit works **for one person, in their own account**. It is not a mass-application tool.
-- **You stay in control.** Nothing is applied to, edited or uploaded without the person's yes.
-  An approved shortlist covers exactly those offers, and every submission is checked on the board.
+- **You stay in control.** Nothing is edited or uploaded without the person's yes. Applications
+  are prepared one by one and **you press the final submit**; there is no bulk mode. Each
+  submission is then checked on the board.
 - **Check each board's terms.** Some boards restrict automated or assisted actions. You are
   responsible for complying: where a board forbids it, use empleo-kit only for search and the
   résumé, and submit by hand.

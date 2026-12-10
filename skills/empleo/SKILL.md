@@ -22,9 +22,9 @@ CLI: `uv run --project ${CLAUDE_PLUGIN_ROOT} empleo-kit <cmd>`.
 2. **Privacy.** Real candidate data lives in `datos/<slug>/` (git-ignored). Never commit it,
    never paste it into issues, logs or public pages. The résumé never carries national ID
    number, date of birth, marital status or family references.
-3. **Human approval.** Searching and saving favourites are fine. Submitting an application,
-   editing the profile, uploading or deleting documents need the person's go-ahead. A shortlist
-   approved in block ("postula a estas 5") covers those applications only.
+3. **Human approval.** Searching and saving favourites are fine. Editing the profile,
+   uploading or deleting documents need the person's go-ahead. Applications are prepared by the
+   agent but **submitted by the person**: the agent never presses the final submit button.
 4. **Be a polite client.** Serial requests, 1–2 s apart, ≤ ~100 per search, filter by title
    before opening descriptions. On HTTP 403 / "Forbidden" / a CAPTCHA: stop immediately, tell
    the person, wait 30–60 min, retry **once**. Never bypass bot detection or CAPTCHAs.

@@ -10,8 +10,8 @@ intake ─► résumé ─► update profile ─► search ─► (approval) ─
 | 1. Résumé | Facts from the current CV go into the YAML; missing facts are asked; a one-page DOCX+PDF is rendered and checked with `empleo-kit ats`. | Agent proposes, person confirms facts |
 | 2. Profile | The board profile is made to match the YAML; the PDF becomes the default document. | Person approves the changes |
 | 3. Search | Polite-rate search, title filter, description reading, fit score; favourites + `postulaciones.csv`. | Agent |
-| 4. Approval | Shortlist with salary, contract and fit. | Person: "apply to these" |
-| 5. Apply | Screening answers from confirmed facts only; every submission verified. | Agent, within the approval |
+| 4. Pick | Shortlist with salary, contract and fit. | Person: "prepare these" |
+| 5. Apply | Screening answers from confirmed facts only; the agent stops before the final submit, the person sends it, then the agent verifies. | Agent prepares, person submits |
 | 6. Follow-up | Read statuses on the board, update the registry. | Agent |
 
 ## With Claude Code

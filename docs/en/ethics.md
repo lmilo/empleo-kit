@@ -5,9 +5,9 @@ empleo-kit acts **for a real person, with their own accounts**. These rules are 
 1. **Truth only.** Everything written in a résumé, profile or screening answer comes from
    `candidato.yaml` or from the person in the conversation. No invented models, skills,
    certificates, dates or channels ("WhatsApp"). Unknown → ask once, in one batch, and record it.
-2. **Human approval for every change.** Searching and saving favourites are fine. Applications,
-   profile edits, uploads and deletions need the person's yes. A shortlist approved in block
-   covers exactly those offers.
+2. **Human approval for every change.** Searching and saving favourites are fine. Profile edits,
+   uploads and deletions need the person's yes. Applications are prepared by the agent and
+   submitted by the person: no bulk mode, and the agent never presses the final submit button.
 3. **Privacy.** Real data lives in `datos/` (git-ignored). Never commit it or paste it into
    issues, logs or public pages. The résumé omits ID number, date of birth, marital status and
    family references (they enable discrimination and identity theft and are not required).

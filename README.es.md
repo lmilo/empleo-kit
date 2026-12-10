@@ -9,7 +9,7 @@ portales de empleo de Latinoamérica. Viene como plugin de Claude Code más util
 - **Cualquier rubro:** transporte, logística, ventas, administrativo, salud, tecnología,
   construcción, servicios generales y call center. Cada uno tiene su ficha, con palabras clave
   ATS, términos de búsqueda y preguntas de filtro frecuentes.
-- **Con aprobación humana:** la persona aprueba la lista corta antes de cualquier envío. Sin
+- **Con aprobación humana:** el agente prepara cada postulación y la persona pulsa el envío final. Sin
   bots, sin saltar CAPTCHAs y sin datos inventados.
 
 Parte de un problema común en la contratación operativa: hojas de vida con tablas, foto y datos
@@ -39,7 +39,7 @@ Archivos: [antes (PDF)](ejemplos/conductor-c2/antes-es.pdf) · después: [ES (PD
    - actualiza el perfil del portal;
    - busca a un ritmo prudente y ordena las ofertas por encaje;
    - guarda favoritos y presenta una lista corta;
-   - postula a las ofertas que la persona aprobó, respondiendo las preguntas de filtro solo con
+   - prepara las postulaciones que la persona eligió, respondiendo las preguntas de filtro solo con
      datos confirmados;
    - verifica cada envío y hace el seguimiento.
 
@@ -74,8 +74,9 @@ necesita la extensión **Claude in Chrome**, con la sesión del candidato abiert
 ## Uso responsable
 empleo-kit trabaja **para una persona, en su propia cuenta**. No es una herramienta de
 postulación masiva.
-- **Tú mantienes el control.** Nada se postula, se edita ni se sube sin el sí de la persona. Una
-  lista corta aprobada cubre exactamente esas ofertas, y cada envío se verifica en el portal.
+- **Tú mantienes el control.** Nada se edita ni se sube sin el sí de la persona. Las postulaciones
+  se preparan una a una y **tú pulsas el envío final**; no hay modo masivo. Luego cada envío se
+  verifica en el portal.
 - **Revisa los términos de cada portal.** Algunos restringen las acciones automatizadas o
   asistidas, y cumplirlos es responsabilidad tuya: donde un portal lo prohíba, usa empleo-kit solo
   para buscar y armar la hoja de vida, y envía tú a mano.
