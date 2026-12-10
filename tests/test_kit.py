@@ -121,3 +121,23 @@ def test_datos_reales_no_se_versionan():
         check=True,
     ).stdout.split()
     assert [f for f in out if f != 'datos/.gitkeep'] == []
+
+
+@needs_office
+def test_ejemplos_publicados_solo_tienen_datos_ficticios():
+    """Los PDF de ejemplos/ solo traen correos @example.com y teléfonos de la plantilla."""
+    import re
+
+    plantilla = EJEMPLO.read_text(encoding='utf-8')
+    pdfs = sorted((ROOT / 'ejemplos').rglob('*.pdf'))
+    assert pdfs
+    for pdf in pdfs:
+        t = exportar.texto(pdf)
+        correos = re.findall(r'[\w.+-]+@[\w-]+\.[\w.]+', t)
+        assert all(c.endswith('@example.com') for c in correos), pdf.name
+        telefonos = re.findall(r'\b3\d{2} \d{3} \d{4}\b', t)
+        assert all(tel in plantilla for tel in telefonos), pdf.name
+        sin_tel = re.sub(r'\b3\d{2} \d{3} \d{4}\b', '', t)
+        assert not re.search(r'[1-9]\d{6,}', sin_tel.replace(' ', '')), (
+            f'número largo en {pdf.name}'
+        )
