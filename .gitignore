@@ -1,0 +1,14 @@
+# Datos reales de candidatos: NUNCA al repo / Real candidate data: NEVER commit
+datos/*
+!datos/.gitkeep
+*.env
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+.playwright-mcp/
+/tmp/
