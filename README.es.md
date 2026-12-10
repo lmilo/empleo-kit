@@ -12,14 +12,22 @@ portales de empleo de Latinoamérica. Viene como plugin de Claude Code más util
 - **Con aprobación humana:** la persona aprueba la lista corta antes de cualquier envío. Sin
   bots, sin saltar CAPTCHAs y sin datos inventados.
 
-Nació de un caso real: la hoja de vida de un conductor rehecha para pasar los filtros ATS y 14
-postulaciones verificadas en Computrabajo en una sola sesión. Las lecciones de esa sesión quedaron
-escritas en las skills.
+Parte de un problema común en la contratación operativa: hojas de vida con tablas, foto y datos
+personales que los filtros ATS leen en desorden o descartan. Las lecciones de usarlo en portales
+reales quedaron escritas en las skills y en el adaptador de cada portal.
 
-Ejemplos generados a partir de un candidato ficticio: [HV en español](ejemplos/conductor-c2/hv-es.pdf) ·
-[HV en inglés](ejemplos/conductor-c2/hv-en.pdf).
+## Antes y después
+Las dos hojas de vida son del mismo candidato **ficticio**. El chequeo es el de la propia CLI
+(`empleo-kit ats … --rubro operativo-transporte`).
 
-<img src="ejemplos/conductor-c2/hv-es.png" alt="HV de ejemplo (español)" width="380"> <img src="ejemplos/conductor-c2/hv-en.png" alt="HV de ejemplo (inglés)" width="380">
+| Antes (HV típica) | Después (empleo-kit, ES) |
+|---|---|
+| <img src="ejemplos/conductor-c2/antes-es.png" alt="Antes: dos columnas en una tabla, foto, cédula" width="360"> | <img src="ejemplos/conductor-c2/hv-es.png" alt="Después: una página, una columna, legible para ATS" width="360"> |
+| 2 páginas · 1 tabla · 50 % de palabras clave · 4 alertas (cédula, estado civil, fecha de nacimiento, referencias familiares) | 1 página · 0 tablas · 80 % de palabras clave · sin alertas |
+
+Archivos: [antes (PDF)](ejemplos/conductor-c2/antes-es.pdf) · después: [ES (PDF)](ejemplos/conductor-c2/hv-es.pdf) · [EN (PDF)](ejemplos/conductor-c2/hv-en.pdf)
+
+<img src="ejemplos/conductor-c2/hv-en.png" alt="HV de ejemplo (inglés)" width="380">
 
 ## Cómo funciona
 1. **`candidato.yaml` es la fuente única.** Guarda los hechos de la persona, sus preferencias y
@@ -62,6 +70,21 @@ uv run empleo-kit ats "datos/ana-perez/hv/HV Ana Pérez - ES.pdf" --rubro admini
 Luego pídele a Claude algo como: *«Organiza la hoja de vida de Ana que está en Descargas y busca
 ofertas de auxiliar administrativa en Medellín, contrato indefinido, mínimo 2,5 M».* Para navegar
 necesita la extensión **Claude in Chrome**, con la sesión del candidato abierta en el portal.
+
+## Uso responsable
+empleo-kit trabaja **para una persona, en su propia cuenta**. No es una herramienta de
+postulación masiva.
+- **Tú mantienes el control.** Nada se postula, se edita ni se sube sin el sí de la persona. Una
+  lista corta aprobada cubre exactamente esas ofertas, y cada envío se verifica en el portal.
+- **Revisa los términos de cada portal.** Algunos restringen las acciones automatizadas o
+  asistidas, y cumplirlos es responsabilidad tuya: donde un portal lo prohíba, usa empleo-kit solo
+  para buscar y armar la hoja de vida, y envía tú a mano.
+- **Despacio y en serie.** Una petición a la vez, con 1–2 s de pausa y unas 100 por búsqueda como
+  máximo. Ante un 403 o un CAPTCHA se detiene y espera; nunca resuelve ni evade CAPTCHAs, crea
+  cuentas ni escribe contraseñas.
+- **Sin datos inventados** en la hoja de vida ni en las preguntas de filtro, y sin datos
+  personales reales en el repositorio (`datos/` lo ignora git y un test lo garantiza).
+- No sirve para spam, para postular por quien no lo pidió ni para rastrear portales a escala.
 
 ## Reglas
 Lee [docs/es/etica.md](docs/es/etica.md):

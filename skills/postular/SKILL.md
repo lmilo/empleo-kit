@@ -21,6 +21,10 @@ valid approval; anything ambiguous → ask.
    "decide tú", pick the option that doesn't exclude them and disclose it afterwards.
 
 ## Apply, one offer at a time
+Pace: serial, never parallel; pause 1–2 s between page loads and longer between submissions. On a
+403, a CAPTCHA or an unexpected login wall, stop and report (see `docs/en/ethics.md` rule 4).
+Never solve or evade a CAPTCHA. If the board's terms forbid automated applications, stop and
+hand the filled-in offer to the person to submit.
 1. Navigate to the offer, click Apply (see `portales/<board>.md` for the button and form).
 2. Fill open questions: focus the textarea via JS, then type with the computer tool (or native
    setter + input/change events). Short, factual, first person, no extras that aren't confirmed
