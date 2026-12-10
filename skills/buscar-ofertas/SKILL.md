@@ -22,7 +22,8 @@ Read `portales/<board>.md` for URL patterns and filter codes.
    filter alone: it drops offers with hidden salary. Run once with it and once without, or
    none and read salary from the description.
 2. Collect cards: id, title, company, city, salary text, contract, URL. Dedupe by URL and by
-   (company, title, city) — mass-transit companies repost the same role.
+   (company, title, city) — mass-transit companies repost the same role, and aggregators
+   (Servicio Público de Empleo) relist Computrabajo offers: keep the original board's link.
 3. Title filter: keep roles that match the trade; drop obvious mismatches (wrong licence
    category, different trade, internships when not wanted).
 4. Open the survivors' descriptions (serially) and extract requirements: licence/certificates,
