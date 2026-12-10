@@ -1,0 +1,129 @@
+# Candidato de EJEMPLO (ficticio). Copia con `empleo-kit init "Nombre Apellido"`
+# y reemplaza todo por datos reales en datos/<slug>/ (carpeta ignorada por git).
+#
+# Textos: escribe solo español, o {es: ..., en: ...} si quieres la HV en inglés.
+# Regla de oro: nada que el candidato no haya confirmado. Si no sabes una fecha,
+# usa duracion_texto; si no sabes un dato, déjalo fuera.
+
+contacto:
+  nombre: Andrés Ejemplo Ruiz
+  ciudad: Medellín, Antioquia
+  telefono: 300 000 0000
+  correo: andres.ejemplo@example.com
+
+titular:
+  es: Operador de bus y conductor | Licencia de conducción C2
+  en: Bus operator and driver | Class C2 commercial license
+
+perfil:
+  es: >-
+    Conductor con más de 4 años de experiencia en operación de buses alimentadores de un sistema
+    de transporte masivo, conducción de vehículos de empresa y distribución de mercancía en camión
+    sencillo y NHR. Me enfoco en la conducción segura y preventiva, el cumplimiento de rutas y
+    horarios, el cuidado del vehículo y el trato amable con pasajeros y clientes. Persona
+    responsable, ordenada y puntual.
+  en: >-
+    Driver with over 4 years of experience operating feeder buses for a mass transit system,
+    driving company vehicles and delivering goods in single-axle and light (NHR) trucks. Focused on
+    safe, defensive driving, on-time routes, vehicle care and courteous service to passengers and
+    customers. Responsible, organized and punctual.
+
+# foto: foto.jpg   # opcional, ruta relativa a este archivo
+
+licencias:
+  - categoria: C2
+    desde: 2010
+  - categoria: A2
+    nota: {es: moto propia, en: own motorcycle}
+
+competencias:
+  - es: Operación de buses alimentadores de transporte masivo
+    en: Mass transit feeder bus operation
+  - es: Conducción de camión sencillo y NHR
+    en: Single-axle and NHR light truck driving
+  - es: Transporte de personal, distribución de mercancía, cargue y descargue
+    en: Staff transport, goods delivery, loading and unloading
+  - es: Conducción preventiva y cumplimiento de normas de tránsito y seguridad vial
+    en: Defensive driving and compliance with traffic and road safety rules
+  - es: Inspección preoperacional del vehículo y reporte de novedades
+    en: Pre-trip vehicle inspection and issue reporting
+  - es: Servicio al cliente y atención a usuarios
+    en: Customer and passenger service
+
+experiencia:
+  - cargo: {es: Operador de bus alimentador, en: Feeder bus operator}
+    empresa: Transportes Ejemplo S.A.S.
+    inicio: 2025-03
+    fin: 2025-11
+    funciones:
+      - es: Operación de buses alimentadores cumpliendo frecuencias e itinerarios.
+        en: Operated feeder buses meeting scheduled frequencies and routes.
+      - es: Atención respetuosa a usuarios y revisión del bus al iniciar y terminar el turno.
+        en: Courteous passenger service and bus checks at the start and end of each shift.
+  - cargo: {es: Conductor, en: Driver}
+    empresa: Servicios Demo S.A.S.
+    inicio: 2024-06
+    fin: 2025-01
+    funciones:
+      - es: Conducción del vehículo asignado según la programación diaria de la empresa.
+        en: Drove the assigned vehicle following the company's daily schedule.
+      - es: Inspección preoperacional y reporte oportuno de novedades mecánicas.
+        en: Pre-trip inspections and timely reporting of mechanical issues.
+  - cargo: {es: Conductor de distribución, en: Delivery driver}
+    empresa: Distribuidora Muestra S.A.S.
+    inicio: 2023-07
+    fin: 2023-10
+    funciones:
+      - es: Distribución de mercancía en camión NHR, con conocimiento de nomenclaturas y rutas.
+        en: Delivered goods in an NHR truck, with solid knowledge of city addresses and routes.
+  - cargo: {es: Conductor, en: Driver}
+    empresa: Transporte Particular
+    duracion_texto: {es: 19 meses, en: 19 months}
+    funciones:
+      - es: Conducción con cumplimiento de recorridos y tiempos de entrega.
+        en: Drove assigned routes meeting delivery times.
+
+educacion:
+  - titulo: {es: Bachiller, en: High school diploma}
+    institucion: Institución Educativa Ejemplo
+    anio: 2008
+
+mostrar_referencias: true
+referencias:
+  - tipo: laboral
+    nombre: Laura Ejemplo
+    relacion: {es: jefe inmediata, en: direct supervisor}
+    telefono: 300 000 0001
+  - tipo: personal
+    nombre: Pedro Muestra
+    telefono: 300 000 0002
+
+preferencias:
+  rubro: operativo-transporte
+  cargos: [operador de bus, conductor C2, conductor de bus, conductor de camión]
+  ubicacion: [Antioquia, Medellín, Valle de Aburrá]
+  contratos: [indefinido, fijo]
+  salario_minimo: 2800000
+  salario_flexible: true
+  educacion_minima: bachiller
+  portales: [computrabajo, magneto, elempleo, spe]
+
+# Hechos confirmados por el candidato para responder preguntas de filtro.
+# El agente NO responde nada que no esté aquí: lo pregunta y lo agrega.
+respuestas_confirmadas:
+  - tema: Diploma y acta de bachiller
+    respuesta: Sí los tiene.
+  - tema: Certificados laborales
+    respuesta: Sí los tiene.
+  - tema: Turno nocturno
+    respuesta: Acepta turno de noche.
+  - tema: Multas o comparendos pendientes
+    respuesta: No tiene.
+  - tema: Disponibilidad
+    respuesta: Tiempo completo.
+  - tema: Vehículos pesados
+    respuesta: Unos 2 años en camión sencillo; también NHR.
+  - tema: Transporte de gas o líquidos inflamables
+    respuesta: No tiene experiencia; le interesa aprender.
+  - tema: Lugar de residencia
+    respuesta: Medellín.
