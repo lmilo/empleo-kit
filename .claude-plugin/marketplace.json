@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "empleo-kit",
+  "owner": { "name": "lmilo", "url": "https://github.com/lmilo" },
+  "description": "Install empleo-kit as a Claude Code plugin.",
+  "plugins": [
+    {
+      "name": "empleo-kit",
+      "source": "./",
+      "description": "ATS résumé + assisted job search and applications (Computrabajo, Magneto, elempleo, SPE).",
+      "license": "MIT",
+      "keywords": ["jobs", "empleo", "resume", "ats", "computrabajo"]
+    }
+  ]
+}

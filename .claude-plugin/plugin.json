@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "empleo-kit",
+  "description": "ATS résumé builder + assisted job search and applications for Latin American job boards (Computrabajo by default; Magneto, elempleo, Servicio Público de Empleo). Human-approved, no bots. / Hoja de vida ATS + búsqueda y postulación asistida.",
+  "version": "0.1.0",
+  "author": { "name": "lmilo", "url": "https://github.com/lmilo" },
+  "homepage": "https://github.com/lmilo/empleo-kit",
+  "repository": "https://github.com/lmilo/empleo-kit",
+  "license": "MIT",
+  "keywords": ["jobs", "empleo", "resume", "hoja-de-vida", "ats", "computrabajo", "magneto", "elempleo", "colombia"]
+}
