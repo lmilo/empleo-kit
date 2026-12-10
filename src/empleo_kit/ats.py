@@ -37,6 +37,56 @@ def normalizar(s: str) -> str:
     return re.sub(r'\s+', ' ', s)
 
 
+_RELLENO = {
+    'de',
+    'del',
+    'la',
+    'el',
+    'los',
+    'las',
+    'y',
+    'e',
+    'en',
+    'a',
+    'con',
+    'para',
+    'por',
+    'and',
+    'of',
+    'the',
+    'in',
+    'to',
+}
+_VENTANA_EXTRA = 2  # palabras de relleno toleradas entre los términos, en orden
+
+
+def aparece(keyword: str, texto: str) -> bool:
+    """¿Menciona `texto` la palabra clave? Coincidencia exacta o, si no, con todos sus
+    términos significativos en orden y con a lo sumo 2 palabras de relleno entre ellos:
+    «licencia C2» cuenta en «Licencia de conducción C2». Normaliza ambos argumentos.
+    """
+    kw, txt = normalizar(keyword), normalizar(texto)
+    if kw in txt:
+        return True
+    terms = [t for t in re.findall(r'\w+', kw) if t not in _RELLENO]
+    if len(terms) < 2:
+        return False
+    words = re.findall(r'\w+', txt)
+    size = len(terms) + _VENTANA_EXTRA
+    for i, w in enumerate(words):
+        if w != terms[0]:
+            continue
+        pos = i
+        for t in terms[1:]:
+            try:
+                pos = words.index(t, pos + 1, i + size)
+            except ValueError:
+                break
+        else:
+            return True
+    return False
+
+
 def palabras_clave_rubro(rubro: str, lang: Lang, rubros_dir: Path = RUBROS_DIR) -> list[str]:
     """Lee las líneas `- es: a, b` / `- en: a, b` de la sección de palabras clave."""
     path = rubros_dir / f'{rubro}.md'
@@ -115,12 +165,11 @@ def revisar(
     raw = exportar.texto(hv)
     norm = normalizar(raw)
     keywords = keywords or []
-    encontradas = [k for k in keywords if normalizar(k) in norm]
+    encontradas = [k for k in keywords if aparece(k, raw)]
     faltantes = [k for k in keywords if k not in encontradas]
     prioritarias = []
     if oferta:
-        oferta_n = normalizar(oferta)
-        prioritarias = [k for k in faltantes if normalizar(k) in oferta_n]
+        prioritarias = [k for k in faltantes if aparece(k, oferta)]
     tablas = len(Document(str(docx)).tables) if docx else 0
     return Informe(
         paginas=exportar.paginas(hv),

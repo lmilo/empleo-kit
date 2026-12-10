@@ -141,3 +141,11 @@ def test_ejemplos_publicados_solo_tienen_datos_ficticios():
         assert not re.search(r'[1-9]\d{6,}', sin_tel.replace(' ', '')), (
             f'número largo en {pdf.name}'
         )
+
+
+def test_aparece_tolera_palabras_intermedias():
+    assert ats.aparece('licencia C2', 'Licencia de conducción C2 vigente')
+    assert ats.aparece('Conducción preventiva', 'conduccion PREVENTIVA')
+    assert not ats.aparece('licencia C2', 'Licencia B1. Curso de C2 de inglés, hace años y años')
+    assert not ats.aparece('manejo defensivo', 'manejo de montacargas')
+    assert not ats.aparece('rutas', 'ruta')  # un solo término: solo coincidencia exacta

@@ -23,7 +23,7 @@ Las dos hojas de vida son del mismo candidato **ficticio**. El chequeo es el de 
 | Antes (HV típica) | Después (empleo-kit, ES) |
 |---|---|
 | <img src="ejemplos/conductor-c2/antes-es.png" alt="Antes: dos columnas en una tabla, foto, cédula" width="360"> | <img src="ejemplos/conductor-c2/hv-es.png" alt="Después: una página, una columna, legible para ATS" width="360"> |
-| 2 páginas · 1 tabla · 50 % de palabras clave · 4 alertas (cédula, estado civil, fecha de nacimiento, referencias familiares) | 1 página · 0 tablas · 80 % de palabras clave · sin alertas |
+| 2 páginas · 1 tabla · 50 % de palabras clave · 4 alertas (cédula, estado civil, fecha de nacimiento, referencias familiares) | 1 página · 0 tablas · 90 % de palabras clave · sin alertas |
 
 Archivos: [antes (PDF)](ejemplos/conductor-c2/antes-es.pdf) · después: [ES (PDF)](ejemplos/conductor-c2/hv-es.pdf) · [EN (PDF)](ejemplos/conductor-c2/hv-en.pdf)
 

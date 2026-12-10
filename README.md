@@ -24,7 +24,7 @@ Both résumés belong to the same **fictitious** candidate. The checker is the C
 | Before (typical résumé) | After (empleo-kit, ES) |
 |---|---|
 | <img src="ejemplos/conductor-c2/antes-es.png" alt="Before: two columns in a table, photo, ID number" width="360"> | <img src="ejemplos/conductor-c2/hv-es.png" alt="After: one page, single column, ATS-readable" width="360"> |
-| 2 pages · 1 table · 50 % keywords · 4 warnings (ID number, marital status, date of birth, family references) | 1 page · 0 tables · 80 % keywords · no warnings |
+| 2 pages · 1 table · 50 % keywords · 4 warnings (ID number, marital status, date of birth, family references) | 1 page · 0 tables · 90 % keywords · no warnings |
 
 Files: [before (PDF)](ejemplos/conductor-c2/antes-es.pdf) · after: [ES (PDF)](ejemplos/conductor-c2/hv-es.pdf) · [EN (PDF)](ejemplos/conductor-c2/hv-en.pdf)
 
